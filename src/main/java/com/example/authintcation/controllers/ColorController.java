@@ -13,18 +13,19 @@ import com.example.authintcation.service.ColorService;
 
 import lombok.RequiredArgsConstructor;
 
-@RestController 
-@RequestMapping ("/web/color")
-@RequiredArgsConstructor 
+@RestController
+@RequestMapping("/web/color")
+@RequiredArgsConstructor
 public class ColorController {
-    private  final ColorService  service;
+    private final ColorService service;
+
     @GetMapping("/view")
-    public List<Color> getColors(){
-        return  service.getColor();
-    } 
+    public List<Color> getColors() {
+        return service.getColor();
+    }
 
     @PostMapping("/create")
-    public Color saveColor(@RequestBody  Color color){
-       return  service.saveColor(color);
-    } 
+    public Color saveColor(@RequestBody Color color) {
+        return service.saveColor(color);
+    }
 }

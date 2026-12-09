@@ -9,16 +9,16 @@ import com.example.authintcation.repository.ColorRepository;
 
 import lombok.RequiredArgsConstructor;
 
-@Service 
-@RequiredArgsConstructor 
-public  class ColorService {
+@Service
+@RequiredArgsConstructor
+public class ColorService {
     private final ColorRepository colorRepo;
 
-    public List<Color> getColor(){
+    public List<Color> getColor() {
         return colorRepo.findAll();
     }
 
-    public Color saveColor(Color color){
-      return  colorRepo.save(color);
+    public Color saveColor(Color color) {
+        return colorRepo.save(color);
     }
 }
